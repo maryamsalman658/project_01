@@ -1,0 +1,222 @@
+/*  Header Section Start */
+.logo-img {
+    margin-right: px;
+    width: 50px;
+}
+
+.h-text-1 {
+    text-transform: capitalize !important;
+    color: black !important;
+    font-size: xx-large !important;
+    font-weight: bold !important;
+
+}
+
+.h-anchor-1 {
+    text-transform: capitalize !important;
+    color: rgba(124, 78, 228, 1) !important;
+
+}
+
+.h-anchor-2 {
+    text-transform: capitalize !important;
+    color: black;
+}
+
+.h-button {
+    text-transform: capitalize !important;
+    background-color: rgba(124, 78, 228, 1) !important;
+    color: white !important;
+}
+
+/*  Header Section End */
+
+/* Hero Section-01 Start */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+.he-bigbox {
+    background-color: rgba(124, 78, 228, 1) !important;
+}
+
+.he-miniheading {
+    text-transform: capitalize;
+    color: white;
+    font-size: small;
+    font-weight: lighter;
+    line-height: 200%;
+    font-family: "Lora", serif !important;
+}
+
+.he-boldheading {
+    color: white !important;
+    line-height: 150%;
+    font-family: "Lora", serif !important;
+
+}
+
+.he-paragraph {
+    color: white !important;
+    font-weight: lighter !important;
+    font-size: 15px;
+    font-family: "Lora", serif !important;
+
+
+}
+
+.he-button {
+    background-color: white !important;
+    color: black !important;
+    margin-top: 30px !important;
+}
+
+/* Hero Section-01 End */
+
+/* Hero Section-02 Start */
+
+.he2-mediumheading {
+    text-transform: capitalize;
+    color: black;
+    line-height: 200%;
+    font-family: "Lora", serif;
+    margin-bottom: 30px;
+    font-weight: bold;
+    font-family: "Lora", serif;
+
+}
+
+.he2-miniheading {
+    color: black;
+    font-size: small;
+    font-weight: lighter;
+    line-height: 200%;
+    font-family: "Lora", serif !important;
+}
+
+.he2-boldheading {
+    color: black !important;
+    line-height: 150%;
+    font-family: "Lora", serif !important;
+}
+
+.he2-paragraph {
+    font-weight: lighter !important;
+    font-size: 15px;
+    font-family: "Lora", serif !important;
+    color: black !important;
+
+}
+
+.he2-button {
+    text-transform: capitalize !important;
+    background-color: white !important;
+    color: rgba(124, 78, 228, 1) !important;
+    border-color: rgba(124, 78, 228, 1);
+    margin-top: 30px !important;
+}
+
+/* Hero Section-02 End */
+/* Feature Section-01 Start */
+.feature1-miniheadings {
+    text-transform: capitalize;
+    color: black;
+    line-height: 200%;
+    font-family: "Lora", serif;
+    margin-bottom: 30px;
+    font-weight: bold;
+    font-family: "Lora", serif;
+
+}
+
+.fe1-mainheading {
+    color: black !important;
+    font-family: "Lora", serif !important;
+    font-weight: bold;
+
+}
+
+.fe1-paragraph {
+    font-weight: lighter !important;
+    font-size: 15px;
+    font-family: "Lora", serif !important;
+    color: black !important;
+
+}
+
+.fe1-icon {
+    color: rgba(124, 78, 228, 1) !important;
+    text-transform: capitalize !important;
+    font-family: "Lora", serif !important;
+
+}
+
+
+/*  Feature Section-01 End*/
+/* Feature Section-02 Start */
+.fe2-bigheading {
+    font-weight: bold !important;
+    font-family: "Lora", serif !important;
+
+}
+
+.feature2-miniheadings {
+    text-transform: capitalize;
+    color: black;
+    line-height: 200%;
+    font-family: "Lora", serif;
+    margin-bottom: 30px;
+    font-weight: bold;
+    font-family: "Lora", serif;
+}
+
+.fe2-mainheading {
+    color: black !important;
+    font-family: "Lora", serif !important;
+    font-weight: bold;
+}
+
+.fe2-paragraph {
+    font-weight: lighter !important;
+    font-size: 15px;
+    font-family: "Lora", serif !important;
+    color: black !important;
+
+}
+
+.fe2-icon {
+    color: rgba(124, 78, 228, 1) !important;
+    text-transform: capitalize !important;
+    font-family: "Lora", serif !important;
+
+}
+
+/*  Feature Section-02 End*/
+
+/* Footer Section Start */
+.f-maintext {
+    color: black;
+    font-weight: bold;
+    text-transform: capitalize;
+    font-family: "Lora", serif;
+    font-size: 28px;
+    margin: 0 0 0 8px;
+}
+
+.f-anchor {
+    text-transform: capitalize !important;
+    font-family: "Lora", serif !important;
+    font-weight: 500 !important;
+
+}
+
+.f-icons {
+    background-color: rgba(124, 78, 228, 1);
+    color: white;
+    font-family: "Lora", serif !important;
+}
+
+.f-paragraph {
+    font-family: "Lora", serif !important;
+
+}
+
+/* Footer Section End */
